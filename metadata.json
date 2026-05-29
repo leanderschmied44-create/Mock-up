@@ -1,0 +1,6 @@
+{
+  "name": "Logo Mockup Studio",
+  "description": "Visualize your logo on various high-fidelity product templates like mugs, t-shirts, notebook, and tote bags with custom placement, scaling, colors, and blending.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
